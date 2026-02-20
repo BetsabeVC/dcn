@@ -1,0 +1,125 @@
+*{
+    
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 1366px;
+    height: 160px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #FF6C36;
+}
+nav{
+    width: 1366px;
+    height: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    overflow: hidden;
+    margin: 0 auto;
+    background-color: #3B6F9F;
+}
+nav a{
+    color: #E5E5E5;
+    text-decoration: none;
+    padding: 15px 20px;
+    transition: .5s;
+    font-family: "Nunito", sans-serif;
+
+}
+body{
+    margin: 0;
+}
+main {
+    margin: 0;
+    width: 100%;
+}
+main a{
+    color: #FF6C36;
+    text-decoration: none;
+}
+.contenedor {
+    display: flex;
+    width: 1366px;
+    margin: 0 auto;
+    background-color: #E5E5E5;
+}
+
+.invitado {
+    width: 65%;
+    padding: 40px;
+}
+
+.der {
+    width: 35%;
+    padding: 40px;
+    background-color: #BABABA;
+}
+h1{
+    color:#FF6C36;
+    text-align: center;
+    
+}
+.persona {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.persona img {
+    width: 300px;
+    height: auto;
+}
+
+.info {
+    padding: 20px;
+}
+h2{
+    text-align: center;
+    color: #3B6F9F;
+    font-family: "Nunito", sans-serif;
+}
+.info h3{
+    text-align: center;
+}
+
+footer {
+    width: 1366px;
+    background-color: #1B6499;
+    margin: 0 auto;
+    
+}
+p{
+    font-family: "Montserrat", sans-serif;
+}
+
+.footerCon {
+    max-width: 1366px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px 10px;
+}
+
+.footer-links a {
+    color: #E5E5E5;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+}
+.registro{
+    margin: 10px 10px;
+}
+footer img{
+    margin: 10px 10px;
+}
